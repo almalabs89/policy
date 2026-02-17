@@ -1,35 +1,67 @@
 # Privacy Policy
+This privacy policy applies to the Heated Rivalry Trivia app (hereby referred to as "Application") for mobile devices that was created by Alma Labs (hereby referred to as "Service Provider") as a Commercial service. This service is intended for use "AS IS".
 
-Last updated: 2026-02-17 19:41:00 UTC
 
-Your privacy is important to us. This privacy policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services. Please read this policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site.
+# Information Collection and Use
+The Application collects information when you download and use it. This information may include information such as
 
-## Information We Collect
-We may collect information about you in a variety of ways. The information we may collect via the site depends on the content and materials you use, and includes:
+- Your device's Internet Protocol address (e.g. IP address)
+- The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
+- The time spent on the Application
+- The operating system you use on your mobile device
 
-### Personal Data
-Personally identifiable information, such as your name, shipping address, email address, and telephone number, that you voluntarily give to us when you register with the site or when you choose to participate in various activities related to the site.
+The Application does not gather precise information about the location of your mobile device.
 
-### Derivative Data
-Information our servers automatically collect when you access the site, such as your IP address, your browser type, your operating system, your access times, and the pages you have viewed directly before and after accessing the site.
 
-## Use of Your Information
-Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via the site to:
+The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
 
-- Create and manage your account.
-- Send you a confirmation email when you register.
-- Enable user-to-user communications.
-- Fulfill and manage purchases, orders, payments, and other transactions related to the site.
-- Generate a personal profile about you to make future visits to the site more personalized.
 
-## Disclosure of Your Information
-We do not share your information with third parties without your consent, except when required by law.
+For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
 
-## Security of Your Information
-We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that no method of transmission over the Internet or method of electronic storage is 100% secure, and we cannot guarantee its absolute security.
 
-## Policy for Children
-We do not knowingly solicit information from or market to children under the age of 13. If we learn that we have collected personal information from a child under age 13 without verification of parental consent, we will delete that information as quickly as possible.
+# Third Party Access
+Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
 
-## Contact Us
-If you have questions or comments about this Privacy Policy, please contact us at: support@example.com
+
+Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+
+- Google Play Services
+
+The Service Provider may disclose User Provided and Automatically Collected Information:
+
+- as required by law, such as to comply with a subpoena, or similar legal process;
+when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
+with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+
+# Opt-Out Rights
+You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+
+
+# Data Retention Policy
+The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at almalabs89@gmail.com and they will respond in a reasonable time.
+
+
+# Children
+The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
+
+
+The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (almalabs89@gmail.com) so that they will be able to take the necessary actions.
+
+
+# Security
+The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+
+
+# Changes
+This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+
+
+This privacy policy is effective as of 2026-02-17
+
+
+# Your Consent
+By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+
+
+# Contact Us
+If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at almalabs89@gmail.com.
